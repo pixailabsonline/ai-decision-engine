@@ -1,0 +1,19 @@
+AI Decision Engine Documentation Repository
+
+Purpose
+Canonical concept authority repository for AI Decision Engine definitions and implementation knowledge.
+
+Core concepts
+AI Decision Engine
+Decision Engine Architecture
+Decision Engine Workflows
+
+Primary source
+https://aicreationlabs.com
+
+Concept hub
+https://aicreationlabs.com/ai-decision-engine/
+
+Author
+Peter Idah
+AI Creation Labs
